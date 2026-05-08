@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies</title>
+    <style>
+#boton-menu {
+    cursor: pointer;
+    padding: 10px;
+    background-color: rgb(37, 37, 66);
+    display: inline-block;
+    position: fixed; 
+    top: 10px;
+    left: 10px;
+    border-radius: 5px;
+    z-index: 100;
+}
+
+#boton-menu div {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 4px 0;
+}
+
+#menu-lateral {
+    height: 100%;
+    width: 0; 
+    position: fixed;
+    z-index: 99;
+    top: 0;
+    left: 0;
+    background-color: rgb(37, 37, 66);
+    overflow-x: hidden;
+    transition: 0.4s; 
+    padding-top: 60px;
+}
+
+#menu-lateral a {
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    display: block;
+    font-family: Arial, sans-serif;
+}
+</style>
+</head>
+<body bgcolor="pink">
+
+<div id="boton-menu" onclick="toggleMenu()">
+    <div></div>
+    <div></div>
+    <div></div>
+</div>
+
+<div id="menu-lateral">
+    <a href="index.html">Datos Personales</a>
+    <a href="academicos.html">Estudios</a>
+    <a href="referencias.html">Referencias</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="multimedia.html">Video y audio</a>
+    <a href="formulario.html">Formulario</a>
+</div>
+    <div id="tres">
+        <h2>Hobbies</h2>
+        <p>Intereses y actividades que disfruto en mi tiempo libre.</p>
+        <ul>
+            <li>Lectura</li>
+            <li>Música</li>
+            <li>Deportes</li>
+            <li>Viajes</li>
+        </ul>
+    </div>
+
+    <hr noshade>
+    <a href="index.html">↑ Volver al inicio</a>
+<script>
+function toggleMenu() {
+    var menu = document.getElementById("menu-lateral");
+    if (menu.style.width === "250px") {
+        menu.style.width = "0";
+    } else {
+        menu.style.width = "250px";
+    }
+}
+</script>
+</body>
+</html>
